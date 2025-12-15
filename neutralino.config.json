@@ -1,0 +1,51 @@
+{
+    "$schema": "https://raw.githubusercontent.com/neutralinojs/neutralinojs/main/schemas/neutralino.config.schema.json",
+    "applicationId": "PutYourAppName",
+    "applicationName": "PutYourAppName",
+    "author": "https://github.com/Soumik-Maji/",
+    "description": "Neutralino JS template for desktop application as per my basic requirement",
+    "version": "1.0.0",
+    "defaultMode": "window",
+    "port": 0,
+    "documentRoot": "/resources/",
+    "url": "/",
+    "enableServer": true,
+    "enableNativeAPI": true,
+    "tokenSecurity": "one-time",
+    "logging": {
+        "enabled": true,
+        "writeToLogFile": true
+    },
+    "nativeAllowList": [
+        "app.exit"
+    ],
+    "modes": {
+        "window": {
+            "title": "PutYourAppName",
+            "width": 800,
+            "height": 500,
+            "minWidth": 400,
+            "minHeight": 200,
+            "center": true,
+            "fullScreen": false,
+            "icon": "/resources/icons/appIcon.png",
+            "alwaysOnTop": false,
+            "enableInspector": true,
+            "borderless": false,
+            "maximize": false,
+            "resizable": true,
+            "hidden": false,
+            "skipTaskbar": false,
+            "exitProcessOnClose": false,
+            "useSavedState": false
+        }
+    },
+    "cli": {
+        "binaryName": "PutYourAppName",
+        "resourcesPath": "/resources/",
+        "extensionsPath": "/extensions/",
+        "clientLibrary": "/resources/neutralino.js",
+        "binaryVersion": "6.4.0",
+        "clientVersion": "6.4.0"
+    }
+}
